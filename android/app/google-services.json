@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055369115560",
+    "project_id": "maza-project-23563",
+    "storage_bucket": "maza-project-23563.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055369115560:android:8e06e000a4e7589fa74f9d",
+        "android_client_info": {
+          "package_name": "com.example.duc_edu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6dt2c7owpmL8dbzNT3esDdjcwwFAfKjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
